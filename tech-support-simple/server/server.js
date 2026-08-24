@@ -14,8 +14,8 @@ if (!process.env.MODEL_ID) {
   throw new Error('MODEL_ID is required in the server environment.')
 }
 
-if (process.env.MODEL_ID !== 'gemma-4-31B-it') {
-  throw new Error('MODEL_ID must be gemma-4-31B-it; no other model is permitted.')
+if (process.env.MODEL_ID.toLowerCase() !== 'gemma-4-31b-it') {
+  throw new Error('MODEL_ID must be gemma-4-31b-it; no other model is permitted.')
 }
 
 if (!process.env.GOOGLE_API_KEY && process.env.MOCK_MODE !== 'true') {
